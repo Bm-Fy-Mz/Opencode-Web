@@ -1,4 +1,4 @@
-## Opencode web interface — LLM Wiki Personal Knowledge Base
+## Opencode web interface — LLM Wiki Knowledge Base
 
 A local-first web chat interface that puts an AI assistant (powered by [opencode](https://opencode.ai)) directly on top of your personal Markdown wiki. Ask questions, run deep research, ingest new sources, and generate reports/slide decks — all grounded in your own knowledge base, with source citations, and with **zero third-party dependencies** (Python stdlib only, no build step, no database).
 
