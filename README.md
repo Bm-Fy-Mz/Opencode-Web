@@ -39,7 +39,7 @@ The app is a thin **proxy + renderer** — all agent work is done by opencode; t
 
 ![Opencode Web Interface](opencode-web.png)
 
-
+##
 ![Architecture workflow](Opencode-mcp-architecture.png)
 
 
