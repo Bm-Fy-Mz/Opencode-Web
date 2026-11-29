@@ -36,9 +36,12 @@ A personal knowledge base is only useful if you can *ask it questions*. This app
 
 The app is a thin **proxy + renderer** — all agent work is done by opencode; the app never touches model APIs itself.
 
+
 ![Opencode Web Interface](opencode-web.png)
 
+
 ![Architecture workflow](Opencode-mcp-architecture.png)
+
 
 The numbered request flow:
 
